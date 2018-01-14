@@ -53,7 +53,7 @@
 }
 </pre>
 <br>
-<h2>New function in wv_windows.inc.php</h2>
+<h2>New function in wb_windows.inc.php</h2>
 <pre>
 /**
  * Set color RGB style
