@@ -38,7 +38,7 @@
         {
             case -1 : return WBC_LV_COLUMNS; //Switch to column mode
             //case -1 : break;    //Line mode set line color
-            case 0 : return WBC_LV_DEFAULT;  //Do not change column 0        $fore = 0x00ff00; break;
+            case 0 : return WBC_LV_DEFAULT;  //Do not change column 0 
             case 1 : $fore = 0; break;
             case 2 : $fore = CYAN; break;
             case 3 : $fore = GREEN; break;
