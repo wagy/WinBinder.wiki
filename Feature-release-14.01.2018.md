@@ -81,8 +81,8 @@ function wb_RGB($r, $g, $b)
 function wb_set_listview_color($lparam3=0, $fore=NOCOLOR, $back=NOCOLOR)
 {
     $ret = WBC_LV_DEFAULT;
-	if ($lparam3 > 0)
-	{
+    if ($lparam3 > 0)
+    {
         $mode = WBC_LV_NONE;
         $setfore = 0;
         $setback = 0;
@@ -96,12 +96,12 @@ function wb_set_listview_color($lparam3=0, $fore=NOCOLOR, $back=NOCOLOR)
             $mode |= WBC_LV_BACK;
             $setback = $back;
         }
-		if ($mode != WBC_LV_NONE)
-		{
+        if ($mode != WBC_LV_NONE)
+	{
             wb_poke($lparam3, pack("iLL", $mode, $setfore, $setback), 12);
             $ret = WBC_LV_DRAW;
-		}
 	}
+    }
     return $ret;
 }
 
