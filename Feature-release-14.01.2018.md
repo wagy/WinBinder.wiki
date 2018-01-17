@@ -1,24 +1,26 @@
-<h2>Class methode as event handler</h2>
+<h2>Class method as event handler</h2>
 <b>wb_set_handler(window, array($this, '<methode name>');</b><br>
-<pre>class Window{
-    private $mainwin = null;
-    public function __construct(){
+<pre>
+class Window{
+        private $mainwin = null;
+        public function __construct(){
         //TODO create a window<br>
         $this->mainwin = wb_create_window(...)
         wb_set_handler($this->mainwin, array($this, "eventHandler");
     }
     public function eventHandler($window, $id, $ctrl=0, $lparam=0, $lparam2=0, $lparam3=0)}
-        //TODO write your handler code<br>
+        //TODO write your handler code
     }
-}</pre>
+}
+</pre>
 <br>
-<h2>Class methode as listview color handler</h2>
+<h2>Class method as listview color handler</h2>
 <pre>class Window{
     private $mainwin = null;
     private $ctrl_list = null;
 
     public function __construct(){
-        //TODO create a window<br>
+        //TODO create a window
         $this->mainwin = wb_create_window(...)
         $this->ctrl_list = wb_create_control(...)
         wb_set_handler($this->mainwin, array($this, "eventHandler");
@@ -26,7 +28,7 @@
     }
 
     public function eventHandler($window, $id, $ctrl=0, $lparam=0, $lparam2=0, $lparam3=0)}
-        //TODO write your handler code<br>
+        //TODO write your handler code
     }
 
     function colorHandler($window, $id, $ctrl=0, $lparam=0, $lparam2=0, $lparam3=0)
@@ -70,7 +72,7 @@ function wb_RGB($r, $g, $b)
 </pre>
 <pre>
 /**
- * Set listeview colors
+ * Set listview colors
  *
  * @param int $lparam3 Address (send by listview color handler)
  *                     of color struct  {mode:0, foreground:0, background:0} C style
